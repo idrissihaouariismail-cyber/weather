@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Weather",
+  "description": "A sleek, modern weather application that provides current weather conditions, hourly and daily forecasts, air quality details, and more, powered by the Gemini API. The UI is based on a professional and clean design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
